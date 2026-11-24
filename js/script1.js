@@ -6730,10 +6730,13 @@ async function compareSheetImport(pageId) {
     const state = sheetImportState[pageId] || [];
     if (!state.length) { alert('Load a file first.'); return; }
     for (const s of state) {
-        const db = await RGDB.fetchTable(s.def.table);
+        let db = await RGDB.fetchTable(s.def.table);
         const idc = s.def.cardIdCol;
+        // research sheets: only this bank's rows count; identity = first 3 columns, so an edited row shows as Updated, not New
+        if (s.def.headers) { const bk = researchMeta.bank.toLowerCase(); db = db.filter(d => String(d.bank ?? '').trim().toLowerCase() === bk); }
+        const keyCols = s.def.headers ? s.def.cols.slice(0, 3) : s.def.cols;
         const keyOf = (row) => idc ? String(row[idc] ?? '').trim().toLowerCase()
-            : s.def.cols.map(c => String(row[c] ?? '').trim().toLowerCase()).join('|');
+            : keyCols.map(c => String(row[c] ?? '').trim().toLowerCase()).join('|');
         const dbByKey = {};
         db.forEach(d => { (dbByKey[keyOf(d)] = dbByKey[keyOf(d)] || []).push(d); });
         s.rows.forEach(row => {
