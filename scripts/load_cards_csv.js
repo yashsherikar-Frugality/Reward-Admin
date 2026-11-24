@@ -106,12 +106,10 @@ const blank = v => v == null || /^(|null|nan|n\/a|na|-|—|tbc)$/i.test(String(v
 
   await c.query('begin');
   try {
-    let n = 0;
-    for (const rec of out) {
-      const ks = Object.keys(rec).filter(k => rec[k] !== undefined);
-      await c.query(`insert into cards (${ks.join(',')}) values (${ks.map((_, i) => '$' + (i + 1)).join(',')}) on conflict (card_id) do update set ${ks.filter(k => k !== 'card_id').map(k => k + '=excluded.' + k).join(',')}`, ks.map(k => rec[k]));
-      n++;
-    }
+    // one statement (a row-by-row loop over the pooler takes ~20 min); created_at/updated_at fall back to now()
+    const ks = [...new Set(out.flatMap(r => Object.keys(r)))].filter(k => !/^(created_at|updated_at)$/.test(k));
+    const n = out.length;
+    await c.query(`insert into cards (${ks.join(',')}) select ${ks.join(',')} from jsonb_populate_recordset(null::cards, $1::jsonb) on conflict (card_id) do update set ${ks.filter(k => k !== 'card_id').map(k => k + '=excluded.' + k).join(',')}`, [JSON.stringify(out)]);
     await c.query('commit'); console.log('APPLIED', n, 'cards');
   } catch (e) { await c.query('rollback'); console.error('ROLLED BACK', e.message); process.exitCode = 1; }
   await c.end();

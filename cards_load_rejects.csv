@@ -1,0 +1,1249 @@
+card_id,column,value,reason
+AEBC-COGR-AMX-001,employment_type,"Corporate",not in dropdown list
+AEBC-COGR-AMX-001,salary,"As per corporate agreement",not numeric(12,2)
+AEBC-COGR-AMX-001,fee_joining_type,"Custom",not in dropdown list
+AEBC-GOCO-AMX-001,employment_type,"Corporate",not in dropdown list
+AEBC-GOCO-AMX-001,salary,"As per corporate agreement",not numeric(12,2)
+AEBC-GOCO-AMX-001,fee_joining_type,"Custom",not in dropdown list
+AEBC-GOLD-AMX-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+AEBC-GOLD-AMX-001,fee_joining_type,"Custom",not in dropdown list
+AEBC-MERE-AMX-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+AEBC-MERE-AMX-001,fee_joining_type,"Custom",not in dropdown list
+AEBC-PLAT-AMX-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+AEBC-PLAT-AMX-001,fee_joining_type,"Custom",not in dropdown list
+AEBC-PLCO-AMX-001,employment_type,"Corporate",not in dropdown list
+AEBC-PLCO-AMX-001,salary,"As per corporate agreement",not numeric(12,2)
+AEBC-PLCO-AMX-001,fee_joining_type,"Custom",not in dropdown list
+AEBC-PLRE-AMX-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+AEBC-PLRE-AMX-001,fee_joining_type,"Custom",not in dropdown list
+AEBC-PLTR-AMX-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+AEBC-PLTR-AMX-001,fee_joining_type,"Custom",not in dropdown list
+AEBC-SMAR-AMX-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+AEBC-SMAR-AMX-001,fee_joining_type,"Custom",not in dropdown list
+AUBL-CHEQ-RUP-CLAS-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+AUBL-CHEQ-VIS-CLAS-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+AUBL-CHEQ-VIS-LED-001,sub_network,"LED",not in dropdown list
+AUBL-CHEQ-VIS-LED-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+BARB-CASH-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+BARB-CORP-MST-CORP-001,sub_network,"Corporate",not in dropdown list
+BARB-CORP-MST-CORP-001,fee_joining_type,"Custom",not in dropdown list
+BARB-CORP-VIS-CORP-001,sub_network,"Corporate",not in dropdown list
+BARB-CORP-VIS-CORP-001,fee_joining_type,"Custom",not in dropdown list
+BARB-EASY-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+BARB-EASY-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+BARB-EASY-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+BARB-EMPO-RUP-BUSN-001,sub_network,"Business",not in dropdown list
+BARB-EMPO-RUP-BUSN-001,fee_joining_type,"Custom",not in dropdown list
+BARB-ETER-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+BARB-ETER-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+BARB-ETER-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-TNUX-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+BARB-ETIP-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+BARB-HPCE-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+BARB-INDX-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+BARB-IPRE-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+BARB-IRCT-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+BARB-MICE-RUP-BUSN-001,sub_network,"Business",not in dropdown list
+BARB-MICE-RUP-BUSN-001,fee_joining_type,"Custom",not in dropdown list
+BARB-NAIR-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+BARB-PRAB-RUP-CLAS-001,credit_score,"Any",not integer
+BARB-PRAB-RUP-PLAT-001,credit_score,"Any",not integer
+BARB-PRAR-RUP-CLAS-001,credit_score,"Any",not integer
+BARB-PRAR-RUP-PLAT-001,credit_score,"Any",not integer
+BARB-PRAU-RUP-CLAS-001,credit_score,"Any",not integer
+BARB-PRAU-RUP-PLAT-001,credit_score,"Any",not integer
+BARB-PREM-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+BARB-PREM-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SWIG-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+BARB-PRIM-VIS-GOLD-001,sub_network,"Gold",not in dropdown list
+BARB-PRIM-VIS-GOLD-001,credit_score,"Any",not integer
+BARB-PSVA-RUP-CLAS-001,credit_score,"Any",not integer
+BARB-SELE-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+BARB-SELE-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SWOR-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+BARB-SNAP-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+BARB-TIAR-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+BARB-UNIG-RUP-GOLD-001,sub_network,"Gold",not in dropdown list
+BARB-UNIG-VIS-GOLD-001,sub_network,"Gold",not in dropdown list
+BB-FLAR-MST-NA-001,annual_percentage_rate_pct,"upto 42",not numeric(5,2)
+BB-FLAR-MST-NA-001,fee_joining_type,"Custom",not in dropdown list
+BB-IGNI-MST-NA-001,fee_joining_type,"Custom",not in dropdown list
+BB-LUMI-MST-NA-001,annual_percentage_rate_pct,"upto 42",not numeric(5,2)
+BB-LUMI-MST-NA-001,fee_joining_type,"Custom",not in dropdown list
+BB-SPAR-MST-NA-001,fee_joining_type,"Custom",not in dropdown list
+CNRB-CAMS-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+CNRB-CAMS-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+CNRB-CORP-VIS-CORP-001,sub_network,"Corporate",not in dropdown list
+CNRB-CORP-VIS-CORP-001,fee_joining_type,"Custom",not in dropdown list
+CNRB-GOLD-MST-GOLD-001,sub_network,"Gold",not in dropdown list
+CNRB-GOLD-VIS-GOLD-001,sub_network,"Gold",not in dropdown list
+CNRB-SEC2-RUP-SEC-001,sub_network,"Secured Select",not in dropdown list
+CNRB-SECU-MST-SEC-001,sub_network,"Secured Gold",not in dropdown list
+CNRB-SECU-RUP-SEC-001,sub_network,"Secured Platinum",not in dropdown list
+CNRB-SECU-VIS-SEC-001,sub_network,"Secured Gold",not in dropdown list
+CNRB-STAN-MST-STND-001,sub_network,"Standard",not in dropdown list
+CSBK-RUPA-RUP-001,fee_joining_type,"Custom",not in dropdown list
+DB-DCNI-VIS-NA-001,salary,"No Minimum Salary",not numeric(12,2)
+DB-DCZE-RUP-NA-001,salary,"No Minimum Salary",not numeric(12,2)
+DB-PLA2-RUP-PLAT-001,salary,"No Minimum Salary",not numeric(12,2)
+DB-PLAT-RUP-NA-001,salary,"No Minimum Salary",not numeric(12,2)
+DB-PLAT-RUP-NA-001,fee_joining_type,"Custom",not in dropdown list
+DB-PLAT-RUP-NA-001,fee_waiver_period,"Calendar year",not in dropdown list
+DB-SEL2-RUP-SELC-001,salary,"No Minimum Salary",not numeric(12,2)
+DB-SELE-RUP-NA-001,salary,"No Minimum Salary",not numeric(12,2)
+DB-SELE-RUP-NA-001,fee_joining_type,"Custom",not in dropdown list
+DB-SELE-RUP-NA-001,fee_waiver_period,"Calendar year",not in dropdown list
+DBIL-DBAL-VIS-NA-001,fee_waiver_spend,"TRV 3000000",not numeric(12,2)
+DBIL-META-VIS-NA-001,fee_waiver_spend,"TRV 20000000",not numeric(12,2)
+DBL-DHNA-VIS-PLAT-001,annual_percentage_rate_pct,"upto 42",not numeric(5,2)
+DBL-DHNA-VIS-PLAT-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+DBL-DHNA-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+DBL-DHSA-RUP-SELC-001,annual_percentage_rate_pct,"upto 42",not numeric(5,2)
+DBL-DHSA-RUP-SELC-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+DBL-DHSA-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+DBL-DHVR-RUP-PLAT-001,annual_percentage_rate_pct,"upto 42",not numeric(5,2)
+DBL-DHVR-RUP-PLAT-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+DBL-DHVR-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+FEDB-CELE-MST-WRLD-001,annual_percentage_rate_pct,"upto 45",not numeric(5,2)
+FEDB-CELE-VIS-INFI-001,annual_percentage_rate_pct,"upto 45",not numeric(5,2)
+FEDB-FEST-RUP-BUSN-001,sub_network,"Business",not in dropdown list
+FEDB-FEST-RUP-BUSN-001,annual_percentage_rate_pct,"Not Applicable",not numeric(5,2)
+FEDB-FEST-VIS-BUSN-001,sub_network,"Business",not in dropdown list
+FEDB-FEST-VIS-BUSN-001,annual_percentage_rate_pct,"Not Applicable",not numeric(5,2)
+FEDB-IMPE-MST-WRLD-001,annual_percentage_rate_pct,"upto 45",not numeric(5,2)
+FEDB-IMPE-VIS-SIGN-001,annual_percentage_rate_pct,"upto 45",not numeric(5,2)
+FEDB-SIGN-MST-PLAT-001,annual_percentage_rate_pct,"upto 45",not numeric(5,2)
+FEDB-SIGN-RUP-PLAT-001,annual_percentage_rate_pct,"upto 45",not numeric(5,2)
+FEDB-SIGN-VIS-PLAT-001,annual_percentage_rate_pct,"upto 45",not numeric(5,2)
+FEDB-WAVE-RUP-CUPI-001,sub_network,"Credit on UPI",not in dropdown list
+FEDB-WAVE-RUP-CUPI-001,annual_percentage_rate_pct,"upto 45",not numeric(5,2)
+HDFC-6ERE-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-6ERE-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-6ERE-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-6ERL-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-6ERL-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-6ERL-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-ALLM-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-ALLM-RUP-PLAT-001,credit_score,"Any",not integer
+HDFC-ALLM-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-ALLM-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BESM-MST-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BESM-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BESM-RUP-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BESM-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BESM-VIS-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BESM-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BESS-MST-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BESS-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BESS-RUP-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BESS-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BESS-VIS-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BESS-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BHAC-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BHAC-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BHAC-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BIZF-MST-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BIZF-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BIZF-RUP-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BIZF-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BIZF-VIS-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BIZF-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BIZG-MST-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BIZG-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BIZG-RUP-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BIZG-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BIZG-VIS-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BIZG-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BIZM-DIN-BLAK-001,sub_network,"Black",not in dropdown list
+HDFC-BIZM-DIN-BLAK-001,employment_type,"Business",not in dropdown list
+HDFC-BIZM-DIN-BLAK-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BIZM-RUP-PLAT-001,credit_score,"Any",not integer
+HDFC-BIZM-RUP-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BIZM-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BIZM-VIS-PLAT-001,credit_score,"Any",not integer
+HDFC-BIZM-VIS-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BIZM-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BIZP-MST-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BIZP-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BIZP-RUP-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BIZP-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BIZP-VIS-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BIZP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BUSC-MST-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BUSC-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BUSC-RUP-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BUSC-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BUSC-VIS-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BUSC-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BUSF-MST-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BUSF-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BUSF-RUP-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BUSF-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BUSF-VIS-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BUSF-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BUSG-MST-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BUSG-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BUSG-RUP-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BUSG-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BUSG-VIS-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BUSG-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BUSM-MST-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BUSM-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BUSM-RUP-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BUSM-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BUSM-VIS-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BUSM-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BUSP-MST-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BUSP-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BUSP-RUP-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BUSP-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BUSP-VIS-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BUSP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BUSR-MST-WRLD-001,employment_type,"Business",not in dropdown list
+HDFC-BUSR-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BUSR-VIS-INFI-001,employment_type,"Business",not in dropdown list
+HDFC-BUSR-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BUST-MST-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-BUST-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-BUST-VIS-SIGN-001,employment_type,"Business",not in dropdown list
+HDFC-BUST-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-CSCM-MST-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-CSCM-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-CSCM-VIS-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-CSCM-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-DCMI-DIN-PREM-001,sub_network,"Premium",not in dropdown list
+HDFC-DCMI-DIN-PREM-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-DCMI-DIN-PRIV-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-DCPR-DIN-PREM-001,sub_network,"Premium",not in dropdown list
+HDFC-DCPR-DIN-PREM-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-DCPR-DIN-PRIV-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-DCRE-DIN-PREM-001,sub_network,"Premium",not in dropdown list
+HDFC-DCRE-DIN-PREM-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-DCRE-DIN-PRIV-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-DIBK-DIN-BLAK-001,sub_network,"Black",not in dropdown list
+HDFC-DIBK-DIN-BLAK-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-DIBK-DIN-PREM-001,sub_network,"Premium",not in dropdown list
+HDFC-DIBK-DIN-PREM-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-DIBM-DIN-BLAK-001,sub_network,"Black",not in dropdown list
+HDFC-DIBM-DIN-BLAK-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-DIBM-DIN-PREM-001,sub_network,"Premium",not in dropdown list
+HDFC-DIBM-DIN-PREM-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-DIPR-DIN-PRIV-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-DOCR-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-DOCR-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-DOCS-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-DOCS-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-DOCS-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-EASE-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-EASE-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-EASE-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-ELEG-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-ELEG-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-ELEG-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-EXCI-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-EXCI-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-EXCI-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-FLIW-DIN-COMM-001,sub_network,"Commercial",not in dropdown list
+HDFC-FLIW-DIN-COMM-001,employment_type,"Business",not in dropdown list
+HDFC-FLIW-DIN-COMM-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-FLIW-RUP-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-FLIW-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-FLIW-VIS-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-FLIW-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-FREE-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-FREE-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-FREE-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-GIGB-MST-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-GIGB-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-GIGB-RUP-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-GIGB-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-GIGB-VIS-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-GIGB-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-HARD-DIN-PREM-001,sub_network,"Premium",not in dropdown list
+HDFC-HARD-DIN-PREM-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-HOGD-DIN-BLAK-001,sub_network,"Black",not in dropdown list
+HDFC-HOGD-DIN-BLAK-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-INDL-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-INDL-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-INDL-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-INFI-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-INFI-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-INFM-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-INFM-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-INTD-DIN-GOLD-001,sub_network,"Gold",not in dropdown list
+HDFC-INTD-DIN-GOLD-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-INTP-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-INTP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-INTS-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-AIRT-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-IRCT-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-IRCT-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-IRCT-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-SAMS-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-MICE-MST-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-MICE-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-MICE-RUP-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-MICE-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-MICE-VIS-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-MICE-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-MILL-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-MILL-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-MILL-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-MONE-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-MONE-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-MONE-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-MONX-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-MONX-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-MONX-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PAYB-MST-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-PAYB-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PAYB-RUP-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-PAYB-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PAYB-VIS-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-PAYB-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PAYD-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PAYD-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PAYD-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PAYS-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PAYS-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PAYS-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PAYT-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PAYT-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PAYT-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PAYU-MST-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-PAYU-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PAYU-RUP-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-PAYU-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PAYU-VIS-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-PAYU-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PHAR-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PHAR-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PHAR-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PHON-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PHON-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PHON-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PHOU-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PHOU-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PHOU-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PINL-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PINL-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PINL-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PINP-MST-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-PINP-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PINP-RUP-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-PINP-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PINP-VIS-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-PINP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PIXG-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PIXG-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PIXP-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PIXP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PTED-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PTED-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-PTED-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-REGA-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+YESB-SEL2-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-REGF-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+YESB-SELE-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-REGG-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+BARB-SELE-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-REGV-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+IOB-PRE2-VIS-SIGN-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+HDFC-RETA-MST-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-RETA-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-RETA-RUP-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-RETA-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-RETA-VIS-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-RETA-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SHOB-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SHOB-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SHOB-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SHOS-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SHOS-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SHOS-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SMAM-MST-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-SMAM-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SMAM-RUP-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-SMAM-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SMAM-VIS-PLAT-001,employment_type,"Business",not in dropdown list
+HDFC-SMAM-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SNAP-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SNAP-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SNAP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SOLI-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SOLI-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SOLI-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SUPE-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SUPE-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SUPE-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SWBK-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SWBK-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SWIG-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-CASP-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-SWOR-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-ROYS-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-TEAP-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-TEAP-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-TEAP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-TIM2-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-TIM2-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-TIM2-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-TIMP-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-TIMP-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-TIMP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-TIMT-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-TIMT-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-TIMT-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-TNUI-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+BARB-PREM-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-TNUX-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-NRIR-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-UPI0-RUP-CUPI-001,sub_network,"Credit on UPI",not in dropdown list
+HDFC-UPI0-RUP-CUPI-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-UPI0-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-UPIB-RUP-COMM-001,sub_network,"Commercial",not in dropdown list
+HDFC-UPIB-RUP-COMM-001,employment_type,"Business",not in dropdown list
+HDFC-UPIB-RUP-COMM-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-UPIB-RUP-SELC-001,employment_type,"Business",not in dropdown list
+HDFC-UPIB-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-UPIM-RUP-CUPI-001,sub_network,"Credit on UPI",not in dropdown list
+HDFC-UPIM-RUP-CUPI-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-UPIM-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+HSBC-CASH-RUP-JCB-001,sub_network,"JCB",not in dropdown list
+HSBC-CASH-RUP-JCB-001,fee_joining_type,"Custom",not in dropdown list
+HSBC-HSLI-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+HSBC-HSP2-MST-WELT-001,fee_joining_type,"Custom",not in dropdown list
+HSBC-HSPR-MST-WELT-001,fee_joining_type,"Custom",not in dropdown list
+HSBC-HSTA-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+HSBC-HSTR-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+HSBC-VALU-VIS-CLAS-001,annual_percentage_rate_pct,"upto 41.88",not numeric(5,2)
+IB-LIC2-RUP-PLAT-001,employment_type,"Salaried, Self-Employed, Retired",not in dropdown list
+IB-LICC-RUP-SELC-001,employment_type,"Salaried, Self-Employed, Retired",not in dropdown list
+ICIC-ACCE-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-ACCE-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-ADAP-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-ADAP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-TNUI-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-AIDG-VIS-GOLD-001,sub_network,"Gold",not in dropdown list
+ICIC-AIDG-VIS-GOLD-001,credit_score,"Any",not integer
+ICIC-AIDG-VIS-GOLD-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-AIRG-VIS-GOLD-001,sub_network,"Gold",not in dropdown list
+ICIC-AIRG-VIS-GOLD-001,credit_score,"Any",not integer
+ICIC-AIRG-VIS-GOLD-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-AIRS-VIS-CLAS-001,credit_score,"Any",not integer
+ICIC-AIRS-VIS-CLAS-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-ALUM-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-ALUM-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-AMAZ-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-AMWA-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-AMWA-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-ASCE-AMX-PLAT-001,credit_score,"Any",not integer
+ICIC-ASCE-AMX-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-BIGG-MST-GOLD-001,sub_network,"Gold",not in dropdown list
+ICIC-BIGG-MST-GOLD-001,credit_score,"Any",not integer
+ICIC-BIGG-MST-GOLD-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-BIGR-MST-CLAS-001,credit_score,"Any",not integer
+ICIC-BIGR-MST-CLAS-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-BIGS-MST-PLAT-001,credit_score,"Any",not integer
+ICIC-BIGS-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-BLUE-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-BLUE-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-BRIC-VIS-CLAS-001,credit_score,"Any",not integer
+ICIC-BRIC-VIS-CLAS-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-BRIP-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-BRIP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-BUSA-AMX-BGLD-001,sub_network,"Business Gold",not in dropdown list
+ICIC-BUSA-AMX-BGLD-001,credit_score,"Any",not integer
+ICIC-BUSA-AMX-BGLD-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-BUSB-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-BUSB-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-BUSE-AMX-BGLD-001,sub_network,"Business Gold",not in dropdown list
+ICIC-BUSE-AMX-BGLD-001,credit_score,"Any",not integer
+ICIC-BUSE-AMX-BGLD-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-BUSL-VIS-CLAS-001,credit_score,"Any",not integer
+ICIC-BUSL-VIS-CLAS-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-BUSO-VIS-CLAS-001,credit_score,"Any",not integer
+ICIC-BUSO-VIS-CLAS-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-CARB-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-CARB-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-CENG-VIS-GOLD-001,sub_network,"Gold",not in dropdown list
+ICIC-CENG-VIS-GOLD-001,credit_score,"Any",not integer
+ICIC-CENG-VIS-GOLD-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-CESB-MST-PLAT-001,credit_score,"Any",not integer
+ICIC-CESB-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-CHEK-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-CHEK-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-CLAB-VIS-CLAS-001,credit_score,"Any",not integer
+ICIC-CLAB-VIS-CLAS-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-CORF-RUP-PLAT-001,credit_score,"Any",not integer
+ICIC-CORF-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-CORF-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-CORF-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-CORG-MST-PLAT-001,credit_score,"Any",not integer
+ICIC-CORG-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-CORL-AMX-GRCD-001,sub_network,"Green Card",not in dropdown list
+ICIC-CORL-AMX-GRCD-001,credit_score,"Any",not integer
+ICIC-CORL-AMX-GRCD-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-CORL-MST-PLAT-001,credit_score,"Any",not integer
+ICIC-CORL-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-CORL-RUP-SELC-001,credit_score,"Any",not integer
+ICIC-CORL-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-CORL-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-CORL-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-CORM-MST-PLAT-001,credit_score,"Any",not integer
+ICIC-CORM-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-CORM-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-CORM-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-CTA0-MST-PLAT-001,credit_score,"Any",not integer
+ICIC-CTA0-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-CTA0-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-CTA0-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-DIAM-MST-WELT-001,credit_score,"Any",not integer
+ICIC-DIAM-MST-WELT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-DIAW-VIS-WRLD-001,credit_score,"Any",not integer
+ICIC-DIAW-VIS-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-EMEM-MST-WELT-001,credit_score,"Any",not integer
+ICIC-EMEM-MST-WELT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-EMEP-MST-SIGN-001,credit_score,"Any",not integer
+ICIC-EMEP-MST-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-CLUV-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-FABS-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-EMIR-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-EMIR-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-PULS-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-EXPR-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-EXPR-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-FEDG-VIS-GOLD-001,sub_network,"Gold",not in dropdown list
+ICIC-FEDG-VIS-GOLD-001,credit_score,"Any",not integer
+ICIC-FEDG-VIS-GOLD-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-FEDS-VIS-CLAS-001,credit_score,"Any",not integer
+ICIC-FEDS-VIS-CLAS-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-FERP-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-FERP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-TNUI-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-FUTG-VIS-GOLD-001,sub_network,"Gold",not in dropdown list
+ICIC-FUTG-VIS-GOLD-001,credit_score,"Any",not integer
+ICIC-FUTG-VIS-GOLD-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-FUTS-VIS-CLAS-001,credit_score,"Any",not integer
+ICIC-FUTS-VIS-CLAS-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-GITJ-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-GITJ-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-GOLB-VIS-GOLD-001,sub_network,"Gold",not in dropdown list
+ICIC-GOLB-VIS-GOLD-001,credit_score,"Any",not integer
+ICIC-GREE-AMX-PLAT-001,credit_score,"Any",not integer
+ICIC-GREE-AMX-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-HELA-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-HELA-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-HPC2-AMX-GRCD-001,sub_network,"Green Card",not in dropdown list
+ICIC-HPC2-AMX-GRCD-001,credit_score,"Any",not integer
+ICIC-HPC2-AMX-GRCD-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-HPC2-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-HPC2-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-HPCC-AMX-GRCD-001,sub_network,"Green Card",not in dropdown list
+ICIC-HPCC-AMX-GRCD-001,credit_score,"Any",not integer
+ICIC-HPCC-AMX-GRCD-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-HPCC-MST-PLAT-001,credit_score,"Any",not integer
+ICIC-HPCC-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-HPCC-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-HPCC-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-HPCG-VIS-GOLD-001,sub_network,"Gold",not in dropdown list
+ICIC-HPCG-VIS-GOLD-001,credit_score,"Any",not integer
+ICIC-HPCG-VIS-GOLD-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-HPCP-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-HPCP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-HPCR-RUP-SELC-001,credit_score,"Any",not integer
+ICIC-HPCR-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-HPCR-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-HPCR-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-HPCS-VIS-CLAS-001,credit_score,"Any",not integer
+ICIC-HPCS-VIS-CLAS-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-INDI-MST-PLAT-001,credit_score,"Any",not integer
+ICIC-INDI-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-INSP-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-INTC-AMX-GRCD-001,sub_network,"Green Card",not in dropdown list
+ICIC-INTC-AMX-GRCD-001,credit_score,"Any",not integer
+ICIC-INTC-AMX-GRCD-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-INTC-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-INTC-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-INTO-AMX-GOLC-001,sub_network,"Gold Card",not in dropdown list
+ICIC-INTO-AMX-GOLC-001,credit_score,"Any",not integer
+ICIC-INTO-AMX-GOLC-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-ZEN0-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-PRIN-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-JETA-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-JETA-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-KINP-MST-PLAT-001,credit_score,"Any",not integer
+ICIC-KINP-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-KINT-MST-TITN-001,sub_network,"Titanium",not in dropdown list
+ICIC-KINT-MST-TITN-001,credit_score,"Any",not integer
+ICIC-KINT-MST-TITN-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-KINW-MST-WRLD-001,credit_score,"Any",not integer
+ICIC-KINW-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-LEAC-MST-PLAT-001,credit_score,"Any",not integer
+ICIC-LEAC-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-LEAC-RUP-SELC-001,credit_score,"Any",not integer
+ICIC-LEAC-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-LEAC-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-LEAC-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-MAKE-MST-PLAT-001,credit_score,"Any",not integer
+ICIC-MAKE-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-MAKE-RUP-SELC-001,credit_score,"Any",not integer
+ICIC-MAKE-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-MAKP-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-MAKP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-PRGE-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-MANP-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-MANP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-MEGA-MST-PLAT-001,credit_score,"Any",not integer
+ICIC-MEGA-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-MINB-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-MINB-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-NRIC-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-NRIC-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-NRIC-VIS-PLAT-002,fee_joining_type,"Custom",not in dropdown list
+PUNB-SIGN-VIS-SIGN-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+PUNB-SIGN-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-ORCE-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-ORCE-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-PARA-VIS-CLAS-001,credit_score,"Any",not integer
+ICIC-PARS-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-PLUX-MST-PLAT-001,credit_score,"Any",not integer
+ICIC-PLUX-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-PLUX-RUP-PLAT-001,credit_score,"Any",not integer
+ICIC-PLUX-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-PLUX-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-PLUX-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-PREG-VIS-GOLD-001,sub_network,"Gold",not in dropdown list
+ICIC-PREG-VIS-GOLD-001,credit_score,"Any",not integer
+ICIC-PREG-VIS-GOLD-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-PRES-VIS-CLAS-001,credit_score,"Any",not integer
+ICIC-PRES-VIS-CLAS-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-PRUL-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-PRUL-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-PTBU-MST-PLAT-001,credit_score,"Any",not integer
+ICIC-PTBU-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-PTBU-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-PTBU-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-PTCI-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-PTID-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-PTID-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-PUNG-VIS-GOLD-001,sub_network,"Gold",not in dropdown list
+ICIC-PUNG-VIS-GOLD-001,credit_score,"Any",not integer
+ICIC-PUNG-VIS-GOLD-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-PUNS-VIS-CLAS-001,credit_score,"Any",not integer
+ICIC-PUNS-VIS-CLAS-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-PURC-MST-PLAT-001,credit_score,"Any",not integer
+ICIC-PURC-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-PURD-MST-PLAT-001,credit_score,"Any",not integer
+ICIC-PURD-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-PURD-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-PURD-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-PURU-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-PURU-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-RUBF-RUP-SELC-001,credit_score,"Any",not integer
+ICIC-RUBF-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-RUBF-VIS-SIGN-001,credit_score,"Any",not integer
+ICIC-RUBF-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-RUBX-AMX-GOLC-001,sub_network,"Gold Card",not in dropdown list
+ICIC-RUBX-AMX-GOLC-001,credit_score,"Any",not integer
+ICIC-RUBX-AMX-GOLC-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-RUBX-MST-WRLD-001,credit_score,"Any",not integer
+ICIC-RUBX-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-RUBX-RUP-SELC-001,credit_score,"Any",not integer
+ICIC-RUBX-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+BARB-ETIG-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-SAPH-AMX-GOLC-001,sub_network,"Gold Card",not in dropdown list
+ICIC-SAPH-AMX-GOLC-001,credit_score,"Any",not integer
+ICIC-SAPH-AMX-GOLC-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-SAPH-MST-WRLD-001,credit_score,"Any",not integer
+ICIC-SAPH-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-SAPH-RUP-SELC-001,credit_score,"Any",not integer
+ICIC-SAPH-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-INTS-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-SARH-MST-PLAT-001,credit_score,"Any",not integer
+ICIC-SARH-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-REGA-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-SINP-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-SINP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-TIMB-VIS-INFI-001,credit_score,"Any",not integer
+ICIC-TIMB-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-TITA-VIS-TITN-001,sub_network,"Titanium",not in dropdown list
+ICIC-TITA-VIS-TITN-001,credit_score,"Any",not integer
+ICIC-TITA-VIS-TITN-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-TOYB-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-TOYB-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-UNIB-MST-PLAT-001,credit_score,"Any",not integer
+ICIC-UNIB-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-UNIF-MST-PLAT-001,credit_score,"Any",not integer
+ICIC-UNIF-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-UNIM-MST-PLAT-001,credit_score,"Any",not integer
+ICIC-UNIM-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-XBOX-VIS-PLAT-001,credit_score,"Any",not integer
+ICIC-XBOX-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+IDFB-ASHV-VIS-INFI-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-ASHV-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+IDFB-BMAX-VIS-SIGN-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-BMUL-VIS-PLAT-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-BMUL-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+IDFB-BUSI-VIS-PLAT-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-BUSI-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+IDFB-CLAS-VIS-PLAT-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-CLUV-MST-WRLD-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-CLUV-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+IDFB-CORP-VIS-CORP-001,sub_network,"Corporate",not in dropdown list
+IDFB-CORP-VIS-CORP-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-CORP-VIS-CORP-001,employment_type,"Business",not in dropdown list
+IDFB-DIAR-VIS-INFI-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-DIAR-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+IDFB-DIGI-RUP-CUPI-001,sub_network,"Credit on UPI",not in dropdown list
+IDFB-DIGI-RUP-CUPI-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-DIGI-RUP-CUPI-001,fee_joining_type,"Custom",not in dropdown list
+IDFB-EARN-RUP-PLAT-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-EARN-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+IDFB-FAST-RUP-PLAT-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-FAST-RUP-PLAT-001,credit_score,"Any",not integer
+IDFB-GAJ0-VIS-INFI-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-GAJ0-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+IDFB-GAJD-RUP-CUPI-001,sub_network,"Credit on UPI",not in dropdown list
+IDFB-GAJD-RUP-CUPI-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-HELC-RUP-PLAT-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-HELC-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+IDFB-INGO-MST-WRLD-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-INGO-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+IDFB-INGO-RUP-PLAT-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-INGO-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+IDFB-LICC-RUP-PLAT-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-LICL-MST-WRLD-001,annual_percentage_rate_pct,"upto 46.2",not numeric(5,2)
+IDFB-LICS-RUP-PLAT-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-LISE-MST-WRLD-001,annual_percentage_rate_pct,"upto 46.2",not numeric(5,2)
+IDFB-MAYU-MST-WRLD-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-MAYU-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+IDFB-MAYU-VIS-INFI-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-MAYU-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+IDFB-MILL-VIS-PLAT-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-POWE-RUP-PLAT-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-POWE-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+IDFB-POWX-RUP-PLAT-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-POWX-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+IDFB-PRIV-VIS-INFI-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-PURC-VIS-PURC-001,sub_network,"Purchasing",not in dropdown list
+IDFB-PURC-VIS-PURC-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-PURC-VIS-PURC-001,employment_type,"Business",not in dropdown list
+IDFB-QUAN-RUP-PLAT-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-SELE-VIS-SIGN-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-SWYP-MST-WRLD-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-SWYP-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+IDFB-WEAL-VIS-INFI-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-WOWB-MST-WRLD-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-WOWB-MST-WRLD-001,credit_score,"Any",not integer
+IDFB-WOWB-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+IDFB-WOWB-RUP-CUPI-001,sub_network,"Credit on UPI",not in dropdown list
+IDFB-WOWB-RUP-CUPI-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-WOWB-RUP-CUPI-001,credit_score,"Any",not integer
+IDFB-WOWX-VIS-INFI-001,annual_percentage_rate_pct,"upto 47.88",not numeric(5,2)
+IDFB-WOWX-VIS-INFI-001,credit_score,"Any",not integer
+IDIB-BHAR-VIS-CLAS-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+IDIB-BHAR-VIS-CLAS-001,fee_joining_type,"Custom",not in dropdown list
+IDIB-BUSI-VIS-BUSN-001,sub_network,"Business",not in dropdown list
+IDIB-BUSI-VIS-BUSN-001,employment_type,"Business, Corporate",not in dropdown list
+IDIB-BUSI-VIS-BUSN-001,fee_joining_type,"Custom",not in dropdown list
+IDIB-CLAS-RUP-CLAS-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+IDIB-CLAS-RUP-CLAS-001,fee_joining_type,"Custom",not in dropdown list
+IDIB-GOLD-VIS-GOLD-001,sub_network,"Gold",not in dropdown list
+IDIB-GOLD-VIS-GOLD-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+IDIB-GOLD-VIS-GOLD-001,fee_joining_type,"Custom",not in dropdown list
+IDIB-PLAT-RUP-PLAT-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+IDIB-PLAT-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+IDIB-PLAT-VIS-PLAT-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+IDIB-PLAT-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+IDIB-SELE-RUP-SELC-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+IDIB-SELE-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+IOB-BAC2-RUP-PLAT-001,salary,"No Minimum Salary",not numeric(12,2)
+IOB-BAC2-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+IOB-BACK-RUP-PLAT-001,salary,"No Minimum Salary",not numeric(12,2)
+IOB-CLAS-VIS-CLAS-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+IOB-GOLD-VIS-GOLD-001,sub_network,"Gold",not in dropdown list
+IOB-GOLD-VIS-GOLD-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+HDFC-REGF-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+IOB-PRE3-RUP-EKA-001,sub_network,"EKAA",not in dropdown list
+IOB-PREM-VIS-PLAT-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+KOTA-8110-VIS-CLAS-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-8110-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-AIR0-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-REGG-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-REGV-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-AMAB-VIS-BUSN-001,sub_network,"Business",not in dropdown list
+KOTA-AMAB-VIS-BUSN-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-BIZ0-VIS-BUSN-001,sub_network,"Business",not in dropdown list
+KOTA-BIZ0-VIS-BUSN-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-BIZE-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-BIZE-VIS-BUSN-001,sub_network,"Business",not in dropdown list
+KOTA-BIZE-VIS-BUSN-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-CASP-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-PRIS-MST-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-CASX-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-CASX-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-CORG-VIS-GOLD-001,sub_network,"Gold",not in dropdown list
+KOTA-CORG-VIS-GOLD-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-CORM-VIS-CPLT-001,sub_network,"Corporate Platinum",not in dropdown list
+KOTA-CORM-VIS-CPLT-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-CORS-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-INDL-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-INDL-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-INFE-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-INGL-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-PRIS-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-INGO-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-INGO-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-INGP-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-CENP-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-LEAP-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-LEAP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-MOJP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-CLUP-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-MILP-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-PRIA-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-PRIV-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-PURC-VIS-BUSN-001,sub_network,"Business",not in dropdown list
+KOTA-PURC-VIS-BUSN-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-PURC-VIS-CORP-001,sub_network,"Corporate",not in dropdown list
+KOTA-PURC-VIS-CORP-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-PVR0-VIS-GOLD-001,sub_network,"Gold",not in dropdown list
+KOTA-PVR0-VIS-GOLD-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-PVR0-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-PVRG-VIS-GOLD-001,sub_network,"Gold",not in dropdown list
+KOTA-PVRG-VIS-GOLD-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-PVRI-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-PVRP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-PRIM-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-SOLB-VIS-BUSN-001,sub_network,"Business",not in dropdown list
+KOTA-SOLB-VIS-BUSN-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-SOLB-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-SOLI-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-UPI0-RUP-CUPI-001,sub_network,"Credit on UPI",not in dropdown list
+KOTA-URBG-VIS-GOLD-001,sub_network,"Gold",not in dropdown list
+KOTA-URBG-VIS-GOLD-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-WHIR-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-PRIP-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-SPRI-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+KVBL-ELIT-MST-NA-001,employment_type,"Salaried, Self-Employed, Business",not in dropdown list
+KVBL-ELIT-RUP-NA-001,employment_type,"Salaried, Self-Employed, Business",not in dropdown list
+KVBL-KVAL-VIS-INFI-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+KVBL-KVAL-VIS-INFI-001,fee_waiver_spend,"Spend 200% of credit limit in Year 1; annual fee waiver in Year 2 as gift vouchers",not numeric(12,2)
+KVBL-KVAU-VIS-PLAT-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+KVBL-KVAU-VIS-PLAT-001,fee_waiver_spend,"Spend 200% of credit limit in Year 1; annual fee waiver in Year 2 as gift vouchers",not numeric(12,2)
+KVBL-KVCO-VIS-PLAT-001,employment_type,"Business, Corporate",not in dropdown list
+KVBL-KVCO-VIS-PLAT-001,salary,"As per corporate agreement",not numeric(12,2)
+KVBL-KVET-VIS-INFI-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+KVBL-KVET-VIS-INFI-001,fee_waiver_spend,"Spend 200% of credit limit in Year 1; annual fee waiver in Year 2 as gift vouchers",not numeric(12,2)
+KVBL-KVHO-VIS-SIGN-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+KVBL-KVPL-VIS-PLAT-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+SBI1-TATS-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+KVBL-PRIM-MST-NA-001,employment_type,"Salaried, Self-Employed, Business",not in dropdown list
+KVBL-PRIM-RUP-NA-001,employment_type,"Salaried, Self-Employed, Business",not in dropdown list
+KVBL-SBIS-MST-NA-001,employment_type,"Salaried, Self-Employed, Business",not in dropdown list
+KVBL-SBIS-VIS-NA-001,employment_type,"Salaried, Self-Employed, Business",not in dropdown list
+PSB-ELIT-VIS-CLAS-001,age_min,"All",not integer
+PSB-ELIT-VIS-CLAS-001,age_max,"All",not integer
+PSB-ELIT-VIS-CLAS-001,credit_score,"Any",not integer
+PSB-ELIT-VIS-CLAS-001,fee_joining_type,"Custom",not in dropdown list
+PSB-PRIM-VIS-CLAS-001,age_min,"All",not integer
+PSB-PRIM-VIS-CLAS-001,age_max,"All",not integer
+PSB-PRIM-VIS-CLAS-001,credit_score,"Any",not integer
+PSB-PRIM-VIS-CLAS-001,fee_joining_type,"Custom",not in dropdown list
+PSB-SBIS-VIS-CLAS-001,age_min,"All",not integer
+PSB-SBIS-VIS-CLAS-001,age_max,"All",not integer
+PSB-SBIS-VIS-CLAS-001,credit_score,"Any",not integer
+PSB-SBIS-VIS-CLAS-001,fee_joining_type,"Custom",not in dropdown list
+PUNB-CLAS-VIS-CLAS-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+PUNB-CLAS-VIS-CLAS-001,fee_joining_type,"Custom",not in dropdown list
+PUNB-GOLD-VIS-GOLD-001,sub_network,"Gold",not in dropdown list
+PUNB-GOLD-VIS-GOLD-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+PUNB-GOLD-VIS-GOLD-001,fee_joining_type,"Custom",not in dropdown list
+PUNB-LUXU-RUP-SELC-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+PUNB-LUXU-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+PUNB-MILL-RUP-PLAT-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+PUNB-MILL-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+PUNB-PAYW-VIS-CLAS-001,fee_joining_type,"Custom",not in dropdown list
+PUNB-PLA2-RUP-PLAT-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+PUNB-PLA2-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+PUNB-PLA3-RUP-PLAT-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+PUNB-PLA3-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+PUNB-PLAT-RUP-PLAT-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+PUNB-PLAT-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+PUNB-PLAT-VIS-PLAT-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+PUNB-PLAT-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+PUNB-SEL2-RUP-SELC-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+PUNB-SEL2-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+PUNB-SEL3-RUP-SELC-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+PUNB-SEL3-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+PUNB-SELE-RUP-SELC-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+PUNB-SELE-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-TCRS-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-APEX-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-BANP-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-BING-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-BING-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-BLOC-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-COOK-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-COOK-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-DMIF-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-EASR-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-EASR-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-FUNX-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-ICON-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-ICON-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-IGLO-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-INDL-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-INDL-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-INSB-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-INSB-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-IRCT-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-IRCT-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-IXTR-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-IXTR-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-JALS-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-LUMI-MST-WELT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-LUMI-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-MOCA-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-MOCA-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-MONB-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-MONB-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-MONP-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-MONP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-MONT-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-MONT-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-MOVM-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-MYFI-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-MYFI-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-NOVA-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-TITN-RUP-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PAIX-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PATS-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PATV-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PLAY-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PLAY-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-POPC-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTAD-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTBO-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTCH-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTCH-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTCL-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTDE-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTDE-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTED-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTED-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTLE-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTLE-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTMA-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTMI-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTMX-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTPR-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTPX-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTPX-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTSD-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTSD-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTSG-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTSG-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTSS-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTSS-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTTE-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTTE-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTVX-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-PTVX-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-QUIC-RUP-CUPI-001,sub_network,"Credit on UPI",not in dropdown list
+RBLB-QUIC-RUP-CUPI-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-SALU-RUP-CUPI-001,sub_network,"Credit on UPI",not in dropdown list
+RBLB-SALU-RUP-CUPI-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-TITN-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-SHOG-VIS-GOLD-001,sub_network,"Gold",not in dropdown list
+RBLB-SHOG-VIS-GOLD-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-SHOP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-SHOR-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-SHOR-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-TITD-MST-TITN-001,sub_network,"Titanium",not in dropdown list
+RBLB-TITD-MST-TITN-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-TVSC-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-TVSC-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-TVSG-MST-GOLD-001,sub_network,"Gold",not in dropdown list
+RBLB-TVSG-MST-GOLD-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-TVSG-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-WOMA-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-WOPR-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-WOPR-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-WOPX-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-WOPX-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-WOSA-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-TSTS-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-WOSL-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-WOSX-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+SB(L-FIRS-VIS-NA-001,credit_score,"Any",not integer
+SB(L-GLOB-VIS-NA-001,credit_score,"Any",not integer
+SB(L-PAIS-RUP-CUPI-001,sub_network,"Credit on UPI",not in dropdown list
+SB(L-PAIS-RUP-CUPI-001,credit_score,"Any",not integer
+SB(L-PEKR-VIS-NA-001,credit_score,"Any",not integer
+SB(L-PEKR-VIS-NA-001,fee_joining_type,"Joining Free / Paid Annual (₹199 + GST AMC for FD < ₹4,500)",not in dropdown list
+SB(L-SBON-RUP-CUPI-001,sub_network,"Credit on UPI",not in dropdown list
+SB(L-SBON-RUP-CUPI-001,credit_score,"Any",not integer
+SB(L-SBON-VIS-NA-001,credit_score,"Any",not integer
+SB(L-SBZE-RUP-CUPI-001,sub_network,"Credit on UPI",not in dropdown list
+SB(L-SBZE-RUP-CUPI-001,credit_score,"Any",not integer
+SB(L-SEC2-VIS-NA-001,credit_score,"Any",not integer
+SB(L-SECU-RUP-CUPI-001,sub_network,"Credit on UPI",not in dropdown list
+SB(L-SECU-RUP-CUPI-001,credit_score,"Any",not integer
+SB(L-SECU-RUP-CUPI-001,fee_joining_type,"Joining Free / Paid Annual (₹299 + GST from 2nd year)",not in dropdown list
+SB(L-SECU-RUP-CUPI-001,fee_annual,"299 + GST from 2nd year onwards",not numeric(12,2)
+SB(L-SECU-VIS-NA-001,credit_score,"Any",not integer
+SB(L-SECU-VIS-NA-001,fee_joining_type,"Joining Free / Paid Annual (₹299 + GST from 2nd year)",not in dropdown list
+SB(L-SECU-VIS-NA-001,fee_annual,"299 + GST from 2nd year onwards",not numeric(12,2)
+SB(L-UPST-RUP-CUPI-001,sub_network,"Credit on UPI",not in dropdown list
+SB(L-UPST-RUP-CUPI-001,credit_score,"Any",not integer
+SBI1-AIPL-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-AIPL-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-AISI-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-UCOP-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-AURM-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+HDFC-MARB-DIN-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-AIRP-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-AIRX-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-INGL-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-DELM-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-INGP-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-ELIT-AMX-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-ELIT-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+KOTA-WHIT-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-ETIG-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-WOSA-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-FABI-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-SELE-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-FBBS-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-MILE-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-MILI-MST-WELT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-MILI-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-VISS-VIS-SIGN-001,card_status,"to be discontinued on 2026-10-31",not in dropdown list
+UTIB-VISS-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-AISI-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-PRIM-AMX-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-PRIM-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-CENE-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-ELIA-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-PRIP-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-ELIT-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-PSBS-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-ETIR-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-RELI-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-RELI-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-RELP-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-RELP-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-SCLA-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-SCLK-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-SELE-VIS-SELC-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-SHAS-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-SHAU-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-SOUP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-SOUS-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-UCOE-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-SSAA-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-SSAU-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-SSAV-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-SSAV-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-TATA-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-ATLS-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-TCRO-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+KVBL-KVSA-VIS-SIGN-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+KVBL-KVSA-VIS-SIGN-001,fee_waiver_spend,"Spend 200% of credit limit in Year 1; annual fee waiver in Year 2 as gift vouchers",not numeric(12,2)
+RBLB-SHOB-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+RBLB-NOVA-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-TNUI-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-INTO-VIS-SIGN-001,credit_score,"Any",not integer
+ICIC-INTO-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-TNUX-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-TNUX-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-TSTA-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-EMER-VIS-SIGN-001,credit_score,"Any",not integer
+ICIC-EMER-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-EMIE-VIS-SIGN-001,credit_score,"Any",not integer
+ICIC-EMIE-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-RUBX-VIS-SIGN-001,credit_score,"Any",not integer
+ICIC-RUBX-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-UCOS-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-UNNA-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-VYAU-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SBI1-YATR-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SCBL-BEYO-MST-WELT-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+SCBL-BEYO-MST-WELT-001,fee_joining_type,"Custom",not in dropdown list
+SCBL-DIGI-VIS-PLAT-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+SCBL-DIGI-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SCBL-EASE-VIS-PLAT-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+SCBL-EASE-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SCBL-INFI-VIS-INFI-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+SCBL-INFI-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+SCBL-MAPL-VIS-PLAT-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+SCBL-MAPL-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SCBL-PLRE-VIS-PLAT-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+SCBL-PLRE-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SCBL-REWA-MST-WRLD-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+SCBL-REWA-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+SCBL-SMAR-VIS-PLAT-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+SCBL-SMAR-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+SCBL-SUTI-MST-TITN-001,sub_network,"Titanium",not in dropdown list
+SCBL-SUTI-MST-TITN-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+SCBL-SUTI-MST-TITN-001,fee_joining_type,"Custom",not in dropdown list
+SCBL-ULTI-MST-WRLD-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+SCBL-ULTI-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+SSFB-SLUP-RUP-CUPI-001,sub_network,"Credit on UPI",not in dropdown list
+SSFB-SLUP-RUP-CUPI-001,credit_score,"Any",not integer
+SSFB-SLUP-RUP-CUPI-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+SSFB-SLUP-RUP-CUPI-001,salary,"No Minimum Salary",not numeric(12,2)
+TMB-RUP2-RUP-PLAT-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+TMB-RUP2-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+TMB-RUP2-RUP-PLAT-001,fee_waiver_period,"Calendar year",not in dropdown list
+TMB-RUPA-RUP-PLAT-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+TMB-RUPA-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+TMB-TMTI-RUP-TITN-001,sub_network,"Titanium",not in dropdown list
+UBIN-CARB-RUP-NA-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+UBIN-HEAL-RUP-NA-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+UBIN-NEXT-RUP-EKA-001,sub_network,"Ekaa",not in dropdown list
+UBIN-RUSE-RUP-SELC-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+UBIN-VIGO-VIS-GOLD-001,sub_network,"Gold",not in dropdown list
+ICIC-SIGN-VIS-SIGN-001,credit_score,"Any",not integer
+ICIC-SIGN-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+UBIN-WELL-RUP-NA-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+USFB-BHAR-RUP-SELC-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+USFB-ROAR-RUP-NA-001,employment_type,"Salaried, Self-Employed",not in dropdown list
+UTIB-ACE0-VIS-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-ACE0-VIS-STND-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-AIRT-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-MANS-VIS-SIGN-001,credit_score,"Any",not integer
+ICIC-MANS-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-NRIS-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-AURA-VIS-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-AURA-VIS-STND-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-CASH-VIS-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-CASH-VIS-STND-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-FIBE-RUP-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-FLIE-MST-SUP-001,sub_network,"Super Elite",not in dropdown list
+UTIB-FLIE-MST-SUP-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-FLIP-MST-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-FLIP-MST-STND-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-FRGE-VIS-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-FRGE-VIS-STND-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-FRGX-VIS-PLU-001,sub_network,"Plus",not in dropdown list
+UTIB-FRGX-VIS-PLU-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-GOOF-RUP-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-HORI-MST-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-HORI-MST-STND-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-HORI-VIS-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-HORI-VIS-STND-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-INDE-RUP-SECU-001,sub_network,"Secured",not in dropdown list
+UTIB-INDE-RUP-SECU-001,credit_score,"Any",not integer
+UTIB-INDE-RUP-SECU-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-INDL-MST-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-INDL-MST-STND-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-INDL-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-INDL-VIS-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-INDL-VIS-STND-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-INDM-MST-PREM-001,sub_network,"Premium",not in dropdown list
+UTIB-INDM-MST-PREM-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-INDM-VIS-PREM-001,sub_network,"Premium",not in dropdown list
+UTIB-INDM-VIS-PREM-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-INGO-RUP-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-INGO-VIS-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-INGP-RUP-PREM-001,sub_network,"Premium",not in dropdown list
+UTIB-INGP-RUP-PREM-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-INGP-VIS-PREM-001,sub_network,"Premium",not in dropdown list
+UTIB-INGP-VIS-PREM-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-KWIK-RUP-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-MAGN-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-MAGN-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-MILM-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-MILW-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-MYZE-RUP-SECU-001,sub_network,"Secured",not in dropdown list
+UTIB-MYZE-RUP-SECU-001,credit_score,"Any",not integer
+UTIB-MYZO-MST-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-MYZO-MST-STND-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-MYZO-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-MYZO-VIS-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-MYZO-VIS-STND-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-NEO0-MST-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-NEO0-MST-STND-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-NEO0-RUP-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-NEO0-VIS-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-NEO0-VIS-STND-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-OLYM-MST-WELT-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-OLYM-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-PRGE-AMX-PRIV-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-SAPH-VIS-SIGN-001,credit_score,"Any",not integer
+ICIC-SAPH-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-PRGY-RUP-SECU-001,sub_network,"Secured",not in dropdown list
+UTIB-PRGY-RUP-SECU-001,credit_score,"Any",not integer
+UTIB-PRGY-RUP-SECU-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-PRUS-VIS-INPR-001,sub_network,"Infinite Privilege",not in dropdown list
+UTIB-PRUS-VIS-INPR-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-RESE-MST-WELT-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-REWA-VIS-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-REWA-VIS-STND-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-SAMI-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-INTR-VIS-SIGN-001,credit_score,"Any",not integer
+ICIC-INTR-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-SCAP-MST-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-SCAP-MST-STND-001,annual_percentage_rate_pct,"upto 52.86",not numeric(5,2)
+UTIB-SCAP-RUP-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-SCAP-RUP-STND-001,annual_percentage_rate_pct,"upto 52.86",not numeric(5,2)
+UTIB-SELE-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-SELE-RUP-SELC-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-ADAS-VIS-SIGN-001,credit_score,"Any",not integer
+ICIC-ADAS-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-SHOS-VIS-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-SHOS-VIS-STND-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-SPIB-VIS-BLAK-001,sub_network,"Black",not in dropdown list
+UTIB-SPIB-VIS-BLAK-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-SPIV-VIS-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-SPIV-VIS-STND-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-SUPM-RUP-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-TITT-VIS-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-TITT-VIS-STND-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-VISI-VIS-INFI-001,card_status,"to be discontinued on 2026-10-31",not in dropdown list
+UTIB-VISI-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-EMIS-VIS-SIGN-001,credit_score,"Any",not integer
+ICIC-EMIS-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+UTIB-VIST-VIS-STND-001,sub_network,"Standard",not in dropdown list
+UTIB-VIST-VIS-STND-001,card_status,"to be discontinued on 2026-10-31",not in dropdown list
+UTIB-VIST-VIS-STND-001,fee_joining_type,"Custom",not in dropdown list
+YESB-ACE0-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+YESB-AINS-RUP-CUPI-001,sub_network,"Credit on UPI",not in dropdown list
+YESB-ANQP-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+YESB-ELIX-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+YESB-EMI0-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+YESB-ESSE-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+YESB-FIRB-MST-BUSN-001,sub_network,"Business",not in dropdown list
+YESB-FIRB-MST-BUSN-001,employment_type,"Business",not in dropdown list
+YESB-FIRB-MST-BUSN-001,fee_joining_type,"Custom",not in dropdown list
+YESB-FIRP-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+YESB-FREO-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+YESB-KLIC-RUP-CUPI-001,sub_network,"Credit on UPI",not in dropdown list
+YESB-MARQ-VIS-INFI-001,fee_joining_type,"Custom",not in dropdown list
+YESB-NOVI-RUP-CUPI-001,sub_network,"Credit on UPI",not in dropdown list
+YESB-PPAI-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+YESB-PRI2-MST-WELT-001,fee_joining_type,"Custom",not in dropdown list
+YESB-PRIV-MST-WELT-001,fee_joining_type,"Custom",not in dropdown list
+YESB-PROB-MST-BUSN-001,sub_network,"Business",not in dropdown list
+YESB-PROB-MST-BUSN-001,employment_type,"Business",not in dropdown list
+YESB-PROB-MST-BUSN-001,fee_joining_type,"Custom",not in dropdown list
+YESB-PROC-MST-TITN-001,sub_network,"Titanium",not in dropdown list
+YESB-PROC-MST-TITN-001,fee_joining_type,"Custom",not in dropdown list
+YESB-PROR-MST-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+YESB-PROX-MST-TITN-001,sub_network,"Titanium",not in dropdown list
+YESB-PROX-MST-TITN-001,fee_joining_type,"Custom",not in dropdown list
+YESB-PRPR-MST-WELT-001,fee_joining_type,"Custom",not in dropdown list
+YESB-RES2-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+YESB-RESE-MST-WRLD-001,fee_joining_type,"Custom",not in dropdown list
+YESB-RUPA-RUP-CUPI-001,sub_network,"Credit on UPI",not in dropdown list
+ICIC-FERS-VIS-SIGN-001,credit_score,"Any",not integer
+ICIC-FERS-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+ICIC-MAKS-VIS-SIGN-001,credit_score,"Any",not integer
+ICIC-MAKS-VIS-SIGN-001,fee_joining_type,"Custom",not in dropdown list
+YESB-UNI0-RUP-CUPI-001,sub_network,"Credit on UPI",not in dropdown list
+YESB-UNI0-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+YESB-WELL-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
+YESB-WELX-VIS-PLAT-001,fee_joining_type,"Custom",not in dropdown list
