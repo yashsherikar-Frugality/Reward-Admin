@@ -7,16 +7,6 @@ erDiagram
   admin_users {
     text email PK
   }
-  benefit_milestones {
-    uuid id PK
-    varchar card_id
-    varchar slab_no
-    varchar milestone_amount
-    varchar milestone_period
-    varchar milestone_benefit_value
-    varchar milestone_benefit_type
-    varchar milestone_benefit_comment
-  }
   benefit_numeric_stats {
     varchar255 source_table PK
     varchar255 column_name PK
@@ -27,69 +17,6 @@ erDiagram
     numeric max
     bigint non_null_count
     timestamptz computed_at
-  }
-  benefit_partner_programs {
-    uuid id PK
-    varchar card_id
-    varchar partner_no
-    varchar partner_program
-    varchar partner_ratio
-    varchar partner_min_transfer
-    varchar partner_transfer_time
-  }
-  card_benefits {
-    varchar card_id PK
-    varchar lounge_program
-    varchar lounge_dom_visits
-    varchar lounge_dom_period
-    varchar lounge_dom_frequency
-    varchar lounge_dom_criteria
-    varchar lounge_int_visits
-    varchar lounge_int_period
-    varchar lounge_int_frequency
-    varchar lounge_int_criteria
-    varchar golf_courses
-    varchar golf_rounds
-    varchar golf_period
-    varchar golf_notes
-    varchar dining_partner
-    varchar dining_discount_type
-    varchar dining_max_discount
-    varchar dining_frequency
-    varchar dining_min_spend
-    varchar dining_notes
-    varchar movie_partner
-    varchar movie_discount_type
-    varchar movie_max_discount
-    varchar movie_frequency
-    varchar movie_ticket_limit
-    varchar movie_days
-    varchar movie_notes
-    varchar spa_partner
-    varchar spa_discount
-    varchar spa_max_discount
-    varchar spa_frequency
-    varchar spa_notes
-    varchar concierge_notes
-    varchar ins_provider
-    varchar ins_coverage
-    varchar ins_policy_link
-    varchar ins_travel
-    varchar ins_purchase_protection
-    varchar ins_personal_accident
-    varchar ins_extended_warranty
-    varchar ins_lost_card_liability
-    varchar fee_waiver_spend
-    varchar fee_waiver_period
-    varchar fuel_rate
-    varchar fuel_max_waiver
-    varchar fuel_period
-    varchar fuel_min_tx
-    varchar fuel_max_tx
-    varchar welcome_value
-    varchar welcome_benefit_type
-    varchar welcome_free_text
-    timestamptz updated_at
   }
   cards {
     varchar50 card_id PK
