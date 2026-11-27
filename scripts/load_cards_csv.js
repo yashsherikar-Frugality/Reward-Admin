@@ -71,6 +71,7 @@ const blank = v => v == null || /^(|null|nan|n\/a|na|-|—|tbc)$/i.test(String(v
       const t = d.type;
       if (col === 'card_id') { rec[col] = id; continue; }
       if (blank(v) && !(t.startsWith('varchar') || t === 'text')) { rec[col] = null; continue; }
+      if (col === 'salary' && /no minimum/i.test(String(v))) { rec[col] = 0; continue; }
       if (/^(numeric|integer)/.test(t)) {
         const n = asNum(v);
         if (n === null || (t === 'integer' && !Number.isInteger(n))) { reject(id, col, v, 'not ' + t); rec[col] = null; }

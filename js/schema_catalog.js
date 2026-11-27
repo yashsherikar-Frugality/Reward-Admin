@@ -2589,7 +2589,32 @@ window.SCHEMA_CATALOG = {
     "World Elite",
     "Select",
     "Privilege",
-    "Classic"
+    "Classic",
+    "LED",
+    "Corporate",
+    "Business",
+    "Gold",
+    "Secured Select",
+    "Secured Gold",
+    "Secured Platinum",
+    "Standard",
+    "Credit on UPI",
+    "Black",
+    "Premium",
+    "Commercial",
+    "JCB",
+    "Business Gold",
+    "Green Card",
+    "Gold Card",
+    "Titanium",
+    "Purchasing",
+    "EKAA",
+    "Corporate Platinum",
+    "Ekaa",
+    "Super Elite",
+    "Plus",
+    "Secured",
+    "Infinite Privilege"
    ]
   },
   {
@@ -2608,7 +2633,8 @@ window.SCHEMA_CATALOG = {
     "Discontinued",
     "Coming Soon",
     "Expired",
-    "Draft"
+    "Draft",
+    "to be discontinued on 2026-10-31"
    ]
   },
   {
@@ -2619,7 +2645,13 @@ window.SCHEMA_CATALOG = {
     "Self-Employed",
     "Corporate Sourced",
     "Professional",
-    "All"
+    "All",
+    "Corporate",
+    "Salaried, Self-Employed",
+    "Business",
+    "Salaried, Self-Employed, Retired",
+    "Business, Corporate",
+    "Salaried, Self-Employed, Business"
    ]
   },
   {
@@ -2644,7 +2676,10 @@ window.SCHEMA_CATALOG = {
     "Zero",
     "Fixed",
     "Variable",
-    "Spend-based"
+    "Spend-based",
+    "Custom",
+    "Joining Free / Paid Annual (₹199 + GST AMC for FD < ₹4,500)",
+    "Joining Free / Paid Annual (₹299 + GST from 2nd year)"
    ]
   },
   {
@@ -2657,7 +2692,8 @@ window.SCHEMA_CATALOG = {
     "Per Transaction",
     "Per Statement Cycle",
     "Lifetime",
-    "One-time"
+    "One-time",
+    "Calendar year"
    ]
   },
   {
