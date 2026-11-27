@@ -75,3 +75,5 @@ The Excel template is built with `node scripts/make_catalog_template.js`.
 
 ## Strict rebuild (PM catalog)
 `supabase/catalog_v5_rebuild.sql` drops and recreates cards, offers, mcc_rules and the wb_* tables exactly per consolidated_fields_catalog-v5 (column names, types, PRIMARY/FOREIGN KEYs, dropdown lists as CHECK constraints). Regenerate with `node scripts/gen_catalog_rebuild.js <catalog.json>`. Load `cards` before any child table (card_id foreign key). wb_contactless was removed per PM. Run the stats-trigger block of `benefit_numeric_stats.sql` again after a rebuild.
+
+-- legacy tables removed 2026-11-27 (empty, unused): card_benefits, benefit_milestones, benefit_partner_programs
