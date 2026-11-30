@@ -184,47 +184,44 @@ erDiagram
     bool is_channel_online
     bool is_channel_instore
   }
-  rs_card_details {
-    uuid id PK
-    text card_variant
-    text network_tier
-    text segment
-    text availability_status
-    text eligibility_credit_limit
-    text welcome_benefit
-    text reward_structure
-    text joining_annual_fee
-    text other_verified_benefits
-    text official_product_link
-    text source_section
-    timestamptz imported_at
-    text bank
-    text source_file
-  }
   rs_card_fee {
     uuid id PK
     text card_variant
-    text joining_fees
-    text condition_for_waiver_of_joining_fees
-    text spent_duration
+    text joining_fee
+    text joining_fee_waiver
+    text joining_fee_spent_period
     text annual_fee
-    text condition_for_waiver_of_annual_fees_retail_spent
-    text spent_duration_of_annual
-    numeric maximum_monthly_fuel_surcharge_waiver_rs
-    numeric maximum_annual_fuel_surcharge_waiver_rs
-    text notes
-    text source
-    timestamptz imported_at
+    text annual_fee_waiver_min_spend
+    text annual_fee_spent_period
+    text fuel_surcharge_waiver
     text bank
     text source_file
+    timestamptz imported_at
   }
-  rs_categorycondition {
+  rs_mcccategory {
+    uuid id PK
+    text mcc
+    text category
+    text standard_category
+    text bank
+    text source_file
+    timestamptz imported_at
+  }
+  rs_categoryconditions {
     uuid id PK
     text category
-    text condition
-    timestamptz imported_at
+    text conditions
     text bank
     text source_file
+    timestamptz imported_at
+  }
+  rs_mcc_mapping_table {
+    uuid id PK
+    text current_category
+    text standard_category
+    text bank
+    text source_file
+    timestamptz imported_at
   }
   rs_clarifi_data {
     uuid id PK
@@ -235,100 +232,36 @@ erDiagram
     text type
     text benefits
     text clarifi_exclusions_rewards
-    varchar3 agriculture_and_veterinary
-    varchar3 alcohol_and_liquor_purchase
-    varchar3 atm_cash_withdrawals
-    varchar3 banking_and_credit_fees
-    varchar3 b2b_business_and_professional_services
-    varchar3 charitable_organizations
-    varchar3 dining
-    varchar3 education
-    varchar3 emi_transactions
-    varchar3 entertainment
-    varchar3 financial_and_investment_services
-    varchar3 fuel
-    varchar3 gambling_and_gaming
-    varchar3 gifts_novelties_and_vouchers
-    varchar3 government_and_taxes
-    varchar3 insurance
-    varchar3 jewelry
-    varchar3 miscellaneous_unclassified
-    varchar3 railway_booking
-    varchar3 rent_and_real_estate
-    varchar3 retail_and_wholesale
-    varchar3 telecom
-    varchar3 tolls_and_bridges
-    varchar3 transit_and_transportation
-    varchar3 utilities
-    varchar3 wallets_and_quasi_cash
-    timestamptz imported_at
+    varchar agriculture_and_veterinary
+    varchar alcohol_and_liquor_purchase
+    varchar atm_cash_withdrawals
+    varchar banking_and_credit_fees
+    varchar b2b_business_and_professional_services
+    varchar charitable_organizations
+    varchar dining
+    varchar education
+    varchar emi_transactions
+    varchar entertainment
+    varchar financial_and_investment_services
+    varchar fuel
+    varchar gambling_and_gaming
+    varchar gifts_novelties_and_vouchers
+    varchar government_and_taxes
+    varchar insurance
+    varchar jewelry
+    varchar miscellaneous_unclassified
+    varchar railway_booking
+    varchar rent_and_real_estate
+    varchar retail_and_wholesale
+    varchar telecom
+    varchar tolls_and_bridges
+    varchar transit_and_transportation
+    varchar utilities
+    varchar wallets_and_quasi_cash
+    varchar medical_and_healthcare
     text bank
     text source_file
-  }
-  rs_mcc {
-    uuid id PK
-    text card_variant
-    text rule_type
-    text category_merchant_type
-    text mcc_code
-    text treatment
-    text condition_rule
-    text source_section_clause
-    text notes
     timestamptz imported_at
-    text bank
-    text source_file
-  }
-  rs_read_me {
-    uuid id PK
-    text topic
-    text research_notes
-    timestamptz imported_at
-    text bank
-    text source_file
-  }
-  rs_reward_calculations {
-    uuid id PK
-    text card_variant
-    text calculation_type
-    text earn_rate_rule
-    text point_value
-    text caps_category_conditions
-    text welcome_bonus
-    text redemption_fee_minimum
-    text expiry_forfeiture
-    text source_issue
-    timestamptz imported_at
-    text bank
-    text source_file
-  }
-  rs_rewards_and_benefits {
-    uuid id PK
-    text card_variant
-    text reward_type
-    text base_earn_rate
-    text accelerated_categories
-    text point_value
-    text welcome_activation
-    text lounge_membership_benefits
-    text milestone_fee_waiver
-    text forex_fuel_conditions
-    text insurance_golf_spa
-    text source
-    timestamptz imported_at
-    text bank
-    text source_file
-  }
-  rs_sources {
-    uuid id PK
-    text source_name
-    text direct_url
-    text source_type
-    text cards_covered
-    text use_verification_notes
-    timestamptz imported_at
-    text bank
-    text source_file
   }
   stats_dirty {
     text source_table PK

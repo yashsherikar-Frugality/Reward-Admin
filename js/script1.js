@@ -5001,12 +5001,12 @@ function buildImportMccPanel() {
         <div id="mccResearchBox" hidden>
             ${researchBankInput()}
             <div class="d-flex gap-2 mb-2">
-                <button class="btn btn-success btn-sm" onclick="saveSheetImport('importMcc')"><i class="fas fa-database me-1"></i> Save to rs_mcc</button>
+                <button class="btn btn-success btn-sm" onclick="saveSheetImport('importMcc')"><i class="fas fa-database me-1"></i> Save to rs_mcccategory</button>
                 <button class="btn btn-outline-secondary btn-sm" onclick="sheetImportState['importMcc']=[];document.getElementById('mccResearchBox').hidden=true;document.getElementById('mccImportTableContainer').hidden=false">Close</button>
             </div>
             <div id="si_preview_importMcc"></div>
         </div>
-        <div class="mb-2"><button class="btn btn-outline-primary btn-sm" onclick="viewSavedMccResearch()"><i class="fas fa-table me-1"></i> View saved research MCC (rs_mcc)</button></div>
+        <div class="mb-2"><button class="btn btn-outline-primary btn-sm" onclick="viewSavedMccResearch()"><i class="fas fa-table me-1"></i> View saved research MCC (rs_mcccategory)</button></div>
         <div id="mccImportTableContainer">
             <div class="d-flex justify-content-between align-items-center mb-3">
                 <h6 class="fw-bold">Imported MCC Data <span id="mccRecordCount" class="badge bg-primary">0 records</span></h6>
@@ -5062,45 +5062,19 @@ function renderMccImportTable(data) {
     tbody.innerHTML = diffRowsHtml(filtered, MCC_IMPORT_COLUMNS, hasStatus, validateMccRow);
 }
 
-// Research-style MCC sheet (Card Variant / Rule Type / Category / MCC Code / Treatment, several
-// codes per cell like "5462; 5812"). Explodes to one row per 4-digit code, like mcc_rules stores
-// them. Rows with no numeric code ("Not published…") are skipped. Card Variant is resolved to a
-// Card ID via cards.product; unmatched names are kept as typed and flagged invalid.
-async function mccRowsFromResearchSheet(json, headers) {
-    const h = name => headers.find(x => x.trim().toLowerCase() === name);
-    const key = { card: h('card variant') || h('card'), rule: h('rule type'), cat: h('category / merchant type'),
-                  code: h('mcc code'), treat: h('treatment'), cond: h('condition / rule') };
-    const norm = s => String(s || '').toLowerCase().replace(/credit card|card/g, '').replace(/[^a-z0-9]/g, '');
-    const cards = await RGDB.fetchCards();
-    const idFor = name => { const n = norm(name); const c = n && cards.find(c => norm(c.product) === n); return c ? c.card_id : String(name || '').trim(); };
-    const out = [];
-    json.forEach(r => {
-        const codes = String(r[key.code] || '').match(/\b\d{4}\b/g) || [];
-        const variant = r[key.card], rule = String(r[key.rule] || '').toLowerCase();
-        const exc = rule.includes('exclusion');
-        const text = [r[key.cat], r[key.treat]].filter(Boolean).join(': ');
-        const slug = String(variant || '').toUpperCase().replace(/[^A-Z0-9]+/g, '_').replace(/^_|_$/g, '');
-        [...new Set(codes)].forEach(code => out.push({
-            'Card': idFor(variant), 'Offer ID': `${slug}-MCC-${code}-${exc ? 'EXC' : 'INC'}`, 'MCC': code,
-            'Inclusion': exc ? 'N/A' : text, 'Exclusion': exc ? text : 'N/A'
-        }));
-    });
-    return out;
-}
-
 function showMccResearch() {
     document.getElementById('mccResearchBox').hidden = false;
     document.getElementById('mccImportTableContainer').hidden = true;
     renderSheetImportPreview('importMcc');
 }
 
-// Saved research MCC rows (rs_mcc), shown in the same preview
+// Saved research MCC rows (rs_mcccategory), shown in the same preview
 async function viewSavedMccResearch() {
-    const def = window.RESEARCH_SCHEMA['MCC'];
+    const def = window.RESEARCH_SCHEMA['MCCCategory'];
     const rows = await RGDB.fetchTable(def.table);
-    sheetImportState['importMcc'] = [{ def, sheetName: 'MCC', rows: rows.map(r => Object.fromEntries(def.cols.map(c => [c, r[c] ?? '']))), compared: false }];
+    sheetImportState['importMcc'] = [{ def, sheetName: 'MCCCategory', rows: rows.map(r => Object.fromEntries(def.cols.map(c => [c, r[c] ?? '']))), compared: false }];
     showMccResearch();
-    if (!rows.length) alert('rs_mcc is empty: nothing saved yet.');
+    if (!rows.length) alert(def.table + ' is empty: nothing saved yet.');
 }
 
 function handleMccExcelImportTable(event) {
@@ -5113,8 +5087,12 @@ function handleMccExcelImportTable(event) {
             const workbook = XLSX.read(data, { type: 'array' });
             // research layout is detected on the raw first row: smartSheetToJson would skip 2 rows
             // (template banner) when it does not recognise the header and drop real data.
-            const rawHdr = (XLSX.utils.sheet_to_json(pickSheet(workbook, 'MCC'), { header: 1, defval: '' })[0] || []).map(h => String(h).trim().toLowerCase());
-            const isResearch = rawHdr.includes('mcc code');
+            // research workbook (Yes Bank layout): a "MCCCategory" sheet, or a sheet headed MCC | Category | Column 1
+            const rsDef = window.RESEARCH_SCHEMA && window.RESEARCH_SCHEMA['MCCCategory'];
+            const rawHdr = (XLSX.utils.sheet_to_json(pickSheet(workbook, 'MCC'), { header: 1, defval: '' })[0] || []).map(normSheet);
+            const rsSheet = rsDef && (findSheet(workbook, 'MCCCategory') ||
+                (rsDef.headers.every(h => rawHdr.includes(normSheet(h))) ? workbook.SheetNames.find(n => workbook.Sheets[n] === pickSheet(workbook, 'MCC')) : null));
+            const isResearch = !!rsSheet;
             const json = isResearch ? [{}] : smartSheetToJson(pickSheet(workbook, 'MCC'));
             if (json.length === 0) {
                 alert('The Excel file is empty.');
@@ -5123,11 +5101,10 @@ function handleMccExcelImportTable(event) {
             const headers = Object.keys(json[0]);
             let mappedData;
             if (isResearch) {
-                // research-format MCC sheet: store as-is in rs_mcc (separate from mcc_rules)
-                const def = window.RESEARCH_SCHEMA['MCC'];
+                // research-format MCC sheet: store as-is in rs_mcccategory (separate from mcc_rules)
                 researchMeta.file = file.name; setResearchBank(bankFromFile(file.name));
-                const rows =extractSheetRowsForDef(workbook, workbook.SheetNames.find(n => n.trim().toLowerCase() === 'mcc'), def);
-                sheetImportState['importMcc'] = [{ def, sheetName: 'MCC', rows, compared: false }];
+                const rows = extractSheetRowsForDef(workbook, rsSheet, rsDef);
+                sheetImportState['importMcc'] = [{ def: rsDef, sheetName: 'MCCCategory', rows, compared: false }];
                 importedMccData = [];
                 document.getElementById('mccExcelImportInput').value = '';
                 showMccResearch();
@@ -6574,7 +6551,7 @@ const normSheet = (s) => String(s).toLowerCase().replace(/[^a-z0-9]/g, '');
 const findSheet = (wb, name) => wb.SheetNames.find(n => normSheet(n) === normSheet(name));
 
 // Research workbook meta: every bank uses the same sheets, so rows are tagged with the bank + file.
-const researchMeta = { bank: '', file: '' };
+const researchMeta = { bank: '', file: '', layoutErrors: [] };
 const bankFromFile = (f) => String(f).replace(/\.[^.]+$/, '').replace(/\(\d+\)/g, '').replace(/[_\s]+/g, ' ')
     .replace(/\s*(credit\s*cards?|cards?)\s*$/i, '').trim();
 function setResearchBank(v) { researchMeta.bank = v.trim(); document.querySelectorAll('.rsBankInput').forEach(i => { if (i.value !== v) i.value = v; }); }
@@ -6586,11 +6563,15 @@ function extractSheetRowsForDef(wb, sheetName, def) {
     if (!ws) return [];
     const norm = normSheet;
     const grid = XLSX.utils.sheet_to_json(ws, { header: 1, defval: '' });
-    const hdrIdx = {};
-    (grid[0] || []).forEach((h, i) => { hdrIdx[norm(h)] = i; });
+    const hdrIdx = {}, hdr = grid[0] || [];
+    hdr.forEach((h, i) => { if (norm(h) && hdrIdx[norm(h)] === undefined) hdrIdx[norm(h)] = i; });
+    // column found by header name. Research sheets: by position only when the file's header cell
+    // there is blank (a missing column stays empty instead of silently taking the neighbour's data)
     const srcIdx = def.cols.map((c, j) => {
         const byHdr = def.headers ? hdrIdx[norm(def.headers[j])] : undefined;
-        return byHdr !== undefined ? byHdr : (hdrIdx[norm(c)] === undefined ? j : hdrIdx[norm(c)]);
+        if (byHdr !== undefined) return byHdr;
+        if (hdrIdx[norm(c)] !== undefined) return hdrIdx[norm(c)];
+        return !def.headers || norm(hdr[j] ?? '') === '' ? j : -1;   // non-research templates keep the old by-position fallback
     });
     const rows = [];
     for (let r = 1; r < grid.length; r++) {
@@ -6630,11 +6611,15 @@ async function onSheetImportFile(pageId, event) {
         const notes = [];
         defs.forEach(({ sheetName, def }) => {
             if (!findSheet(wb, sheetName)) { notes.push('Missing sheet: ' + sheetName.trim()); return; }
-            const have = new Set((XLSX.utils.sheet_to_json(wb.Sheets[findSheet(wb, sheetName)], { header: 1, defval: '' })[0] || []).map(norm));
-            const miss = def.headers.filter((h, j) => def.cols[j] && !have.has(norm(h)) && !/^(notes|source)$/.test(def.cols[j]));
+            const hdr = XLSX.utils.sheet_to_json(wb.Sheets[findSheet(wb, sheetName)], { header: 1, defval: '' })[0] || [];
+            const have = new Set(hdr.map(norm));
+            const miss = def.headers.filter((h, j) => !have.has(norm(h)) && !have.has(norm(def.cols[j])) && norm(hdr[j] ?? '') !== '');
             if (miss.length) notes.push(sheetName.trim() + ': missing column(s) ' + miss.join(', '));
         });
-        if (notes.length) alert('Check the file layout:\n' + notes.join('\n'));
+        // a missing column would be saved empty, so the file must be fixed first (missing sheets are fine)
+        researchMeta.layoutErrors = notes.filter(n => !n.startsWith('Missing sheet'));
+        if (notes.length) alert('Check the file layout:\n' + notes.join('\n') + (researchMeta.layoutErrors.length
+            ? '\n\nSaving is blocked until the column headers match the template (import_template_research.xlsx).' : ''));
     }
     sheetImportState[pageId] = state;
     document.getElementById('si_actions_' + pageId).hidden = false;
@@ -6765,6 +6750,7 @@ async function saveSheetImport(pageId) {
     if (nBad) { alert(nBad + ' row(s) have values that do not match the PM column types / dropdown lists (marked red). Fix them in the file and re-import.'); return; }
     const research = state.some(s => s.def.headers);
     if (research && !researchMeta.bank) { alert('Enter the Bank name first (top of the page).'); return; }
+    if (pageId === 'importResearch' && researchMeta.layoutErrors.length) { alert('Fix the file layout first:\n' + researchMeta.layoutErrors.join('\n')); return; }
     if (!confirm(`Save ${state.map(s => s.def.table).join(', ')}` + (research ? ` for "${researchMeta.bank}"? Existing rows of this bank in these tables are replaced.` : ' now?'))) return;
     let total = 0, failed = 0;
     for (const s of state) {
@@ -7055,7 +7041,7 @@ function showPage(pageId) {
     } else if (pageId === 'importResearch') {
         document.getElementById('importResearchContainer').innerHTML = buildSheetImportPanel(
             'importResearch', 'Import Research Sheets',
-            'Research workbook (Card Fee, Clarifi Data, Card Details, categoryCondition, Rewards &amp; Benefits, MCC, Sources, Read Me, Reward Calculations). Sheet names and column headers are checked; each sheet saves to its own table.'
+            'Research workbook, Yes Bank layout (Card Fee, MCCCategory, CategoryConditions, MCC Mapping table, Clarifi Data). Sheet names and column headers are checked; each sheet saves to its own table.'
         ).replace('<div class="d-flex gap-2 align-items-center mb-3" id="si_actions_importResearch"', researchBankInput() + '$&') + '<div class="text-end mt-2"><button class="btn btn-success btn-sm" onclick="saveSheetImport(&quot;importResearch&quot;)"><i class="fas fa-database me-1"></i> Save Research Sheets</button></div>';
         if ((sheetImportState['importResearch'] || []).length) {
             document.getElementById('si_actions_importResearch').hidden = false;
