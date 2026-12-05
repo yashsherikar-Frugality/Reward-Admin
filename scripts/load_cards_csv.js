@@ -18,10 +18,7 @@ const rows = X.utils.sheet_to_json(csv.Sheets[csv.SheetNames[0]], { defval: '', 
   .map(r => Object.fromEntries(Object.entries(r).map(([k, v]) => [k.trim(), typeof v === 'string' ? v.trim() : v])));
 
 // ---- PM lookups (same rules as scripts/clean_cards_pm.js)
-const MOJI = [['Ã¢â€šÂ¹', '₹'], ['â‚¹', '₹'], ['â€”', '—'], ['â€“', '–'], ['â€™', '’'], ['â‚¬', '€'], ['Ã©', 'é']];
-const fixMoji = s => typeof s === 'string' ? MOJI.reduce((t, [a, b]) => t.split(a).join(b), s) : s;
-const fz = s => fixMoji(String(s == null ? '' : s)).toLowerCase().replace(/[^a-z0-9.]/g, '');
-const asNum = s => { const t = String(s == null ? '' : s).replace(/[,%\s₹]/g, ''); return t !== '' && !isNaN(Number(t)) ? Number(t) : null; };
+const { coerce, fixMoji, fz, asNum } = require('./coerce');
 const keys = s => { const n = asNum(s); return n === null ? [fz(s)] : ['#' + n, '~' + n.toFixed(2)]; };
 const wb = X.readFile('test/Cards_DB +Later changes.xlsx');
 const sheet = n => X.utils.sheet_to_json(wb.Sheets[n], { header: 1, defval: '' }).slice(1).filter(r => r.some(c => c !== ''));
@@ -34,10 +31,6 @@ const L = {
 };
 const billing = sheet('BillingDays').filter(r => r[0] !== 'Issuer').map(r => ({ k: fz(String(r[0]).replace(/\(.*?\)/g, '')), min: asNum(r[1]), max: asNum(r[2]) }));
 const NET = { americanexpress: 'amex' };
-// obvious synonyms of a PM dropdown value (anything else is reported, not guessed)
-const ALIAS = { card_status: { functional: 'Active' }, network: { amex: 'American Express' }, fee_joining_type: { free: 'Zero', ltf: 'Zero', paid: 'Fixed' }, fee_waiver_period: { yearly: 'Annual', membershipyear: 'Annual' } };
-const blank = v => v == null || /^(|null|nan|n\/a|na|-|—|tbc)$/i.test(String(v).trim());
-
 (async () => {
   const c = new Client({ host: process.env.PGPOOL || 'aws-0-ap-northeast-2.pooler.supabase.com', port: 5432, user: 'postgres.kuetejqcmlwfspigbjef', ssl: { rejectUnauthorized: false } });
   await c.connect();
@@ -63,38 +56,9 @@ const blank = v => v == null || /^(|null|nan|n\/a|na|-|—|tbc)$/i.test(String(v
     const ik = fz(String(src.issuer).replace(/\(.*?\)/g, '')), b = billing.find(x => x.min !== null && ik.startsWith(x.k));
     if (b) { rec.grace_period_min_days = b.min; rec.grace_period_max_days = b.max; }
 
-    // 3. type + list coercion to the PM definition
-    for (const [col, d] of Object.entries(CAT)) {
-      let v = rec[col];
-      if (v === undefined) continue;
-      if (typeof v === 'string') v = v.trim();
-      const t = d.type;
-      if (col === 'card_id') { rec[col] = id; continue; }
-      if (blank(v) && !(t.startsWith('varchar') || t === 'text')) { rec[col] = null; continue; }
-      if (col === 'salary' && /no minimum/i.test(String(v))) { rec[col] = 0; continue; }
-      if (/^(numeric|integer)/.test(t)) {
-        const n = asNum(v);
-        if (n === null || (t === 'integer' && !Number.isInteger(n))) { reject(id, col, v, 'not ' + t); rec[col] = null; }
-        else rec[col] = n;
-      } else if (t === 'boolean') {
-        const s = String(v).toLowerCase();
-        rec[col] = /^(true|yes|y|1)$/.test(s) ? true : /^(false|no|n|0)$/.test(s) ? false : (reject(id, col, v, 'not boolean'), null);
-      } else if (t === 'date') {
-        const m = String(v).match(/^(\d{1,2})[-/.](\d{1,2})[-/.](\d{4})$/) || String(v).match(/^(\d{4})-(\d{2})-(\d{2})/);
-        if (!m) { reject(id, col, v, 'not a date'); rec[col] = null; }
-        else rec[col] = m[1].length === 4 ? `${m[1]}-${m[2]}-${m[3]}` : `${m[3]}-${m[2].padStart(2, '0')}-${m[1].padStart(2, '0')}`;
-      } else if (t.startsWith('timestamptz')) { rec[col] = blank(v) ? null : v;
-      } else {   // text
-        if (blank(v)) { rec[col] = String(v) === '' || lists[col] ? null : v; continue; }
-        if (lists[col]) {
-          const al = (ALIAS[col] || {})[fz(v)], hit = lists[col].find(i => fz(i) === fz(al || v));
-          if (hit) rec[col] = hit; else { reject(id, col, v, 'not in dropdown list'); rec[col] = null; }
-        } else {
-          const len = (t.match(/varchar\((\d+)\)/) || [])[1];
-          if (len && String(v).length > +len) { reject(id, col, String(v).slice(0, 60), 'longer than ' + len); rec[col] = null; }
-        }
-      }
-    }
+    // 3. type + list + spec range checks (scripts/coerce.js)
+    rec.card_id = id;
+    coerce(rec, CAT, lists, reject, id);
     out.push(rec);
   }
 

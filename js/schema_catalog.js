@@ -391,7 +391,7 @@ window.SCHEMA_CATALOG = {
     },
     "offer_id": {
      "from": "offer_id",
-     "type": "varchar(50)"
+     "type": "varchar(100)"
     },
     "category": {
      "from": "category",
@@ -566,7 +566,7 @@ window.SCHEMA_CATALOG = {
     },
     "offer_id": {
      "from": "offer_id",
-     "type": "varchar(50)"
+     "type": "varchar(100)"
     },
     "mcc": {
      "from": "mcc",

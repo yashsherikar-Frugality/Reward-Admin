@@ -5314,27 +5314,24 @@ function clearAllDataFilters() {
     });
 }
 
-// Every source table + the column that holds the card id.
+// Only the PM catalog tables (js/schema_catalog.js: cards, offers, mcc_rules, wb_*), in catalog order.
+// Rows come back from RGDB under the legacy column name ("from"), so show those keys.
 function allDataSources() {
-    const list = [];
-    const S = window.WORKBOOK_SCHEMA || {};
-    // card master first, then the rest in a sensible order
-    const order = ['Card Details', 'Lounge Details', 'Golf Benefits', 'Dining Discounts', 'Movie BOGO',
-        'Spa-Wellness Privileges', 'Concierge Service', 'Insurance Benefits', 'Fee Waiver',
-        'Fuel Surcharge Waiver', 'Welcome Benefits-Bonus', 'Milestone Details', 'Partner Program Details',
-        'Reward Structure', 'Token Enabled', 'UPI Supported', 'offers', 'mcc'];
-    const byLabel = {};
-    Object.values(S).forEach(d => { byLabel[d.label] = d; });
-    order.forEach(lbl => { if (byLabel[lbl]) list.push(byLabel[lbl]); });
-    Object.values(S).forEach(d => { if (!list.includes(d)) list.push(d); });
-    return list;
+    const T = (window.SCHEMA_CATALOG || {}).tables || {};
+    return Object.entries(T).map(([table, d]) => ({
+        table, label: table, cardIdCol: 'card_id',
+        cols: Object.entries(d.columns).map(([name, c]) => c.from || name),
+    }));
 }
 
+// DB stores no empty values: unknown = 'NA' (text), -1 (number), 1900-01-01 (date). Show all of them as NA.
+const naShow = v => (v === -1 || v === '-1' || v === '-1.00' || v === '1900-01-01') ? 'NA' : v;
+
 function allDataTableHtml(def, rows) {
-    const cols = def.cols.filter(c => c !== 'id' && c !== 'imported_at');
+    const cols = def.cols.filter(c => !['id', 'imported_at', 'created_at', 'updated_at'].includes(c));
     const head = cols.map(c => `<th class="text-nowrap" style="font-size:.68rem;">${escapeHtml(c)}</th>`).join('');
     const body = rows.map(r =>
-        `<tr>${cols.map(c => `<td style="font-size:.68rem;">${escapeHtml(r[c])}</td>`).join('')}</tr>`
+        `<tr>${cols.map(c => `<td style="font-size:.68rem;">${escapeHtml(naShow(r[c]))}</td>`).join('')}</tr>`
     ).join('');
     return `
     <div class="mb-4">
@@ -5352,7 +5349,7 @@ function allDataTableHtml(def, rows) {
 
 async function runAllDataSearch() {
     const out = document.getElementById('allDataResults');
-    if (!window.WORKBOOK_SCHEMA) { out.innerHTML = '<p class="text-danger">workbook_schema.js not loaded.</p>'; return; }
+    if (!window.SCHEMA_CATALOG) { out.innerHTML = '<p class="text-danger">schema_catalog.js not loaded.</p>'; return; }
 
     const id = (document.getElementById('allDataSearch').value || '').trim();
     const fv = (i) => (document.getElementById(i) || {}).value || '';
@@ -5373,14 +5370,8 @@ async function runAllDataSearch() {
     } else {
         const f = { ...filters };
         if (f.sub_network) f.sub_network = '%' + f.sub_network + '%';   // stored value may keep the network word
-        const wbHits = await RGDB.fetchByFilter('wb_card_details', f);
-        const cardsHits = await RGDB.fetchByFilter('cards', {
-            instrument_type: filters.instrument_type, issuer: filters.issuer, product: filters.product,
-            network: filters.network, sub_network: filters.sub_network ? '%' + filters.sub_network + '%' : '',
-        });
-        cardIds = [...new Set([
-            ...wbHits.map(r => r.card_id), ...cardsHits.map(r => r.card_id),
-        ].filter(Boolean).map(String))];
+        const cardsHits = await RGDB.fetchByFilter('cards', f);
+        cardIds = [...new Set(cardsHits.map(r => r.card_id).filter(Boolean).map(String))];
         const parts = Object.entries(filters).filter(([, v]) => v).map(([k, v]) => escapeHtml(`${k}=${v}`));
         label = `${parts.join(' · ')} → ${cardIds.length} card(s)`;
         if (!cardIds.length) { out.innerHTML = `<p class="text-muted">No cards match ${parts.join(' · ')}.</p>`; return; }
